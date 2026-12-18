@@ -24,5 +24,5 @@ Une GitHub Action exécute le script de création de bucket, sans clé, grâce a
 
 
 ### Exécution de la GitHub Action
+<img width="2906" height="842" alt="image" src="https://github.com/user-attachments/assets/71d61335-d3fa-4808-af59-af7885b3a0db" />
 
-TON_IMAGE_3
