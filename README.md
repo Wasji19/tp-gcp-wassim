@@ -4,8 +4,7 @@
 
 ## TP Impersonation
 
-Exécution du script en local sans clé statique, avec l'impersonation d'un compte de service.
-
+### Droit d'impersonation sur le compte de service
 <img width="1418" height="366" alt="image" src="https://github.com/user-attachments/assets/50b3a80d-7c0b-4f76-91cb-f870ea6128f3" />
 
 ### Création du bucket
